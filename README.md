@@ -1,40 +1,40 @@
 # 💖 Happy Birthday My Love – Romantic Birthday Website
 
-A beautiful, romantic, and interactive birthday surprise website created with **HTML5, Tailwind CSS, CSS3, and JavaScript**.
+A beautiful, romantic, and interactive birthday surprise website created using HTML5, CSS3, Tailwind CSS, and JavaScript.
 
-This project is designed to make someone's birthday special through romantic messages, beautiful animations, memorable photo galleries, and interactive surprises.
+This website is designed to make someone's birthday unforgettable with personalized love messages, beautiful animations, memorable photo galleries, and interactive surprises.
 
 ## 🌐 Live Demo
 
-Add your deployed website URL here.
+**[Visit Happy Birthday My Love](https://pahlad-sahani.github.io/Girlfriend-birthday/)**
 
 ## ✨ Features
 
 - 💗 Beautiful romantic birthday landing page
 - 💌 Personalized love letter section
 - ❤️ Reasons Why I Love You section
-- 📅 Beautiful relationship memory timeline
+- 📅 Relationship memory timeline
 - 📸 Interactive photo gallery with lightbox
 - 🎁 Surprise gift box with confetti animation
 - ⏳ Live birthday countdown timer
 - 💕 Floating hearts animation
 - 🌈 Animated gradient background
-- ✨ Smooth scrolling and scroll reveal animations
-- 📱 Fully responsive design for mobile, tablet, and desktop
-- 🎨 Modern glassmorphism UI design
+- ✨ Smooth scrolling and scroll reveal effects
+- 📱 Responsive design for mobile, tablet, and desktop
+- 🎨 Modern glassmorphism UI
 
 ## 🛠️ Technologies Used
 
-- **HTML5** – Website structure
-- **CSS3** – Custom styling and animations
-- **Tailwind CSS 3.4.17** – Responsive UI design
-- **JavaScript (Vanilla JS)** – Interactive functionality
-- **Google Fonts** – Great Vibes and Poppins
+- HTML5
+- CSS3
+- Tailwind CSS 3.4.17
+- JavaScript (Vanilla JS)
+- Google Fonts – Great Vibes and Poppins
 
 ## 📂 Project Structure
 
 ```text
-Happy-Birthday-Website/
+Girlfriend-birthday/
 │
 ├── index.html
 ├── m1.avif
@@ -48,76 +48,51 @@ Happy-Birthday-Website/
 
 ## 🚀 Getting Started
 
-Follow these steps to run the project locally.
-
-### 1. Clone the Repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/pahlad-sahani/Girlfriend-birthday.git
 ```
 
-### 2. Open Project Folder
+### Navigate to the Project
 
 ```bash
-cd YOUR-REPOSITORY
+cd Girlfriend-birthday
 ```
 
-### 3. Run the Website
+### Run the Website
 
 Open `index.html` in your browser.
 
-No installation or build process is required.
+No additional installation or build process is required.
 
 ## 🎨 Customization
 
-You can personalize the website by editing the following:
+You can customize the website by editing:
 
-- **Birthday Message:** Update the hero heading and subtitle.
-- **Love Letter:** Customize the romantic messages.
-- **Photo Gallery:** Replace the existing images with your favorite memories.
-- **Memory Timeline:** Add your special relationship moments.
-- **Future Dreams:** Customize your shared dreams.
-- **Birthday Countdown:** Change the target date in the JavaScript countdown function.
-- **Colors:** Modify the CSS variables inside the `:root` selector.
-
-## 📱 Responsive Design
-
-The website is designed to work across:
-
-- Desktop computers
-- Laptops
-- Tablets
-- Smartphones
-
-## 📸 Screenshots
-
-Add your project screenshots here.
-
-```markdown
-![Birthday Website Preview](screenshots/homepage.png)
-```
+- Birthday messages and headings
+- Romantic love letter
+- Photo gallery images
+- Relationship memories
+- Future dreams
+- Birthday countdown target date
+- Colors, fonts, and animations
 
 ## 🌍 Deployment
 
-You can deploy this website using:
+This project is hosted using **GitHub Pages**.
 
-- GitHub Pages
-- Netlify
-- Vercel
-- Any static web hosting service
-
-## ❤️ Purpose
-
-This project was created to express love, happiness, and beautiful memories through a personalized digital birthday surprise.
+Live Website: https://pahlad-sahani.github.io/Girlfriend-birthday/
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Pahlad Kumar Sahani**
 
-- GitHub: https://github.com/pahlad-sahani
+- GitHub: [@pahlad-sahani](https://github.com/pahlad-sahani)
+- Live Project: [Girlfriend Birthday Website](https://pahlad-sahani.github.io/Girlfriend-birthday/)
 
 ---
 
 ⭐ If you like this project, don't forget to give it a star!
 
-Made with ❤️ and lots of love.
+**Made with ❤️ and lots of love.**
